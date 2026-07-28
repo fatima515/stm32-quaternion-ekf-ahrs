@@ -1,0 +1,3 @@
+../Core/Src/mpu9250.c:15:6:MPU9250_Init	1
+../Core/Src/mpu9250.c:75:6:MPU9250_CalibrateGyro	2
+../Core/Src/mpu9250.c:112:6:MPU9250_Read	1
